@@ -7,9 +7,11 @@ My work primarily revolves around JavaScript and TypeScript, with a growing pass
 
 ### Areas of Expertise
 
-- **Frontend:** Skilled in React and Next.js for creating dynamic and responsive user interfaces.
-- **Backend:** Proficient in Node.js and Express.js for building scalable and secure APIs.
-- **Database:** Experienced with MongoDB and exploring relational databases.
+- **Frontend:** React, Vite, Next.js, Tailwind CSS, and modern UI development.
+- **Backend:** Node.js, Express.js, Bun, and REST API development.
+- **Databases:** PostgreSQL, MongoDB, SQLite, Prisma, and Drizzle ORM.
+- **Cloud & DevOps:** Linux, Docker, Cloudflare, VPS deployment, and CI/CD fundamentals.
+- **AI & Machine Learning:** Python, Machine Learning, Deep Learning fundamentals, and AI application development.
 
 ### Preferred Tech Stack
 
